@@ -20,6 +20,6 @@
     "@modelcontextprotocol/server-filesystem": "2.3.0"
   },
   "devDependencies": {
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   }
 }
