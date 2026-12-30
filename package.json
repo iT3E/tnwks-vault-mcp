@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.2",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.6.0",
     "@modelcontextprotocol/server-filesystem": "2.3.0"
   },
   "devDependencies": {
