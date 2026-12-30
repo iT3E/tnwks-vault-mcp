@@ -3,6 +3,12 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.3.0 - 2026-12-30
+
+### Changed
+
+* Dependency updates, and a change of the Dockerfile goes to the model review
+
 ## v0.2.2 - 2026-12-21
 
 ### Fixed
