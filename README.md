@@ -97,7 +97,7 @@ can not be turned off without a change to the file server. They are
 
 ## What is in it
 
-- **Node** 24, the `node:24.22.3-trixie-slim` image at its digest
+- **Node** 26, the `node:26.15.1-trixie-slim` image at its digest
   ([`Dockerfile`](Dockerfile)).
 - **The packages** of [`package-lock.json`](package-lock.json), each with its
   integrity hash: `@modelcontextprotocol/server-filesystem` 2.3.0,
