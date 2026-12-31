@@ -3,6 +3,12 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.4.0 - 2026-12-31
+
+### Changed
+
+* Node 26.15.1 and the MCP node package 2.1.3
+
 ## v0.3.0 - 2026-12-30
 
 ### Changed
